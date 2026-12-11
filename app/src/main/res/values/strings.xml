@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Easy Print</string>
+    <string name="brand_title_caps">EASY PRINT</string>
+    <string name="made_by_mandeep">Made By Mandeep</string>
+    <string name="splash_tagline">Direct Wi-Fi &amp; USB Printing Studio</string>
+    <string name="app_version">1.0.0</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_printers">Printers</string>
+    <string name="nav_settings">Settings</string>
+    <string name="privacy_offline_guarantee">100% Offline &amp; Local. No login, no cloud servers, and no external data uploads. Your Aadhaar, ID cards, scans, and PDFs stay strictly on your device.</string>
+</resources>

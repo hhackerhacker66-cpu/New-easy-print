@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Standard USB Printer Class (Class 7, Subclass 1 - Bidirectional, Unidirectional & IPP-over-USB) -->
+    <usb-device class="7" subclass="1" />
+    <!-- HP Printers & Smart Tank / DeskJet / LaserJet / OfficeJet (VID 0x03F0 = 1008) -->
+    <usb-device vendor-id="1008" />
+    <!-- Canon Printers & PIXMA / imageCLASS (VID 0x04A9 = 1193) -->
+    <usb-device vendor-id="1193" />
+    <!-- Epson Printers & EcoTank / WorkForce / TM Thermal (VID 0x04B8 = 1208) -->
+    <usb-device vendor-id="1208" />
+    <!-- Brother Printers (VID 0x04F9 = 1273) -->
+    <usb-device vendor-id="1273" />
+    <!-- Samsung / HP Laser Printers (VID 0x04E8 = 1256) -->
+    <usb-device vendor-id="1256" />
+    <!-- Xerox Printers (VID 0x0924 = 2340) -->
+    <usb-device vendor-id="2340" />
+    <!-- Pantum Printers (VID 0x232B = 9003) -->
+    <usb-device vendor-id="9003" />
+    <!-- Ricoh Printers (VID 0x05CA = 1482) -->
+    <usb-device vendor-id="1482" />
+    <!-- Kyocera Printers (VID 0x0482 = 1154) -->
+    <usb-device vendor-id="1154" />
+    <!-- Lexmark Printers (VID 0x043D = 1085) -->
+    <usb-device vendor-id="1085" />
+    <!-- Dell Printers (VID 0x413C = 16700) -->
+    <usb-device vendor-id="16700" />
+    <!-- Fujifilm Printers (VID 0x04CB = 1227) -->
+    <usb-device vendor-id="1227" />
+    <!-- Kodak Printers (VID 0x040A = 1034) -->
+    <usb-device vendor-id="1034" />
+    <!-- Panasonic Printers (VID 0x04DA = 1242) -->
+    <usb-device vendor-id="1242" />
+    <!-- Zebra Label Printers (VID 0x0A5F = 2655) -->
+    <usb-device vendor-id="2655" />
+    <!-- Star Micronics Thermal Printers (VID 0x0519 = 1305) -->
+    <usb-device vendor-id="1305" />
+    <!-- Bixolon Thermal Printers (VID 0x1504 = 5380) -->
+    <usb-device vendor-id="5380" />
+</resources>

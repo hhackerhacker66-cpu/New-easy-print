@@ -1,0 +1,6 @@
+{
+  "name": "Easy Print",
+  "description": "Offline-first native mobile printing, HP All-in-One Wi-Fi IPP and USB printing, PDF tools, ID/Aadhaar print studio, and 3-mode document scanner by Mandeep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
